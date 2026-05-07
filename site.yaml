@@ -1,4 +1,4 @@
-siteTitle: YAP
+siteTitle: "wodezhandian"
 siteDescription:
   en: Yet-another press site for tiny notes, pages, and happy yap yap yap publishing.
   chs: 一个 yet-another press 小站，用来发布轻巧的文章、页面，还有快乐的 yap yap yap。
@@ -11,6 +11,6 @@ themePack: native
 repoAutofillFromPages: true
 repo:
   provider: github
-  owner: EkilyHQ
-  name: YAP
+  owner: dimojang
+  name: test1
   branch: main
